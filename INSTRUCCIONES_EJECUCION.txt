@@ -1,0 +1,35 @@
+PROYECTO FULL STACK HRM - CONTRATACION
+
+BACKEND (IntelliJ IDEA)
+1. Abrir la carpeta: hrm-system-develop
+2. Ejecutar el modulo: contracting
+3. Comando recomendado desde terminal en la raiz hrm-system-develop:
+   chmod +x contracting/mvnw
+   ./contracting/mvnw -f pom.xml -pl contracting -am spring-boot:run
+4. API disponible en: http://localhost:8080/api
+5. H2 Console: http://localhost:8080/h2-console
+   JDBC URL: jdbc:h2:mem:contractingdb
+   Usuario: sa
+   Password: vacio
+
+FRONTEND (Visual Studio Code)
+1. Abrir la carpeta: proyecto-contrato-react
+2. Instalar dependencias: npm install
+3. Ejecutar: npm run dev
+4. Abrir: http://localhost:5173
+5. Usuario demo: documento 123456789
+
+ENDPOINTS PRINCIPALES
+- GET    /api/contracts
+- POST   /api/contracts
+- PUT    /api/contracts/{id}
+- DELETE /api/contracts/{id}
+- GET    /api/employees
+- POST   /api/employees
+- POST   /api/users/register
+- POST   /api/users/login
+
+NOTAS
+- El backend usa base de datos H2 en memoria para funcionar sin configurar MySQL.
+- El frontend consume la API con VITE_API_URL o por defecto http://localhost:8080/api.
+- Si el backend esta apagado, el frontend mantiene fallback local con localStorage para evitar pantalla rota.
